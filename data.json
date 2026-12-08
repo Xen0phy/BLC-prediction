@@ -1117,5 +1117,13 @@
     "retired": false,
     "type": "short",
     "vintage": null
+  },
+  {
+    "name": "Sun Core",
+    "added": "2026-12-08",
+    "appearances": [],
+    "retired": false,
+    "type": "long",
+    "vintage": null
   }
 ]
